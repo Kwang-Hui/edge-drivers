@@ -1,0 +1,4 @@
+name: AOYAN AY204T Presence Sensor
+packageKey: aoyan-ay204t-presence
+permissions:
+  zigbee: {}

@@ -1,0 +1,11 @@
+zigbeeManufacturer:
+  - id: AOYAN/AY204T/padded
+    deviceLabel: AOYAN AY204T Presence Sensor
+    manufacturer: "AOYAN           "
+    model: AY204T
+    deviceProfileName: tuya-presence-sensor-4
+  - id: AOYAN/AY204T
+    deviceLabel: AOYAN AY204T Presence Sensor
+    manufacturer: AOYAN
+    model: AY204T
+    deviceProfileName: tuya-presence-sensor-4
