@@ -2,7 +2,7 @@
 
 ## AOYAN AY204T Presence Sensor
 
-AOYAN AY204T Zigbee 센서의 재실, 조도, 온도, 습도를 SmartThings에 표시하는 Edge 드라이버입니다. 프로필 이름은 `tuya-presence-sensor-4`입니다.
+AOYAN AY204T와 HOBEIAN ZG-204ZV Zigbee 센서를 지원하는 Edge 드라이버입니다. AY204T는 `tuya-presence-sensor-4` 프로필에서 재실, 조도, 온도, 습도를 표시합니다. 온습도 미탑재 ZG-204ZV는 `tuya-presence-sensor-2` 프로필에서 재실과 조도를 표시합니다.
 
 ### 설치
 
@@ -11,11 +11,11 @@ AOYAN AY204T Zigbee 센서의 재실, 조도, 온도, 습도를 SmartThings에 �
 3. **AOYAN AY204T Presence Sensor**를 선택해 허브에 설치합니다.
 4. 새 센서는 SmartThings 앱에서 추가합니다. 이미 연결된 센서는 기기 상세 화면의 **⋮ → 드라이버 → 다른 드라이버 선택**에서 이 드라이버로 전환할 수 있습니다.
 
-### 지원 Zigbee fingerprint
+### 지원 기기
 
-| Fingerprint ID | 제조사 문자열 | 모델 문자열 |
-| --- | --- | --- |
-| `AOYAN/AY204T` | `AOYAN` | `AY204T` |
-| `AOYAN/AY204T/padded` | `AOYAN` 뒤에 ASCII 공백 11개 | `AY204T` |
+| 제조사 | 모델 | 프로필 | 측정 기능 |
+| --- | --- | --- | --- |
+| AOYAN | `AY204T` | `tuya-presence-sensor-4` | 재실, 조도, 온도, 습도 |
+| HOBEIAN | `ZG-204ZV` (온습도 미탑재 버전에서 확인) | `tuya-presence-sensor-2` | 재실, 조도 |
 
-두 fingerprint는 동일한 `tuya-presence-sensor-4` 프로필을 사용합니다. [Fingerprint 원본](aoyan-ay204t/fingerprints.yml)
+AY204T는 제조사 문자열 `AOYAN`과 뒤에 ASCII 공백 11개가 붙은 문자열에 모두 매칭됩니다. [Fingerprint 원본](aoyan-ay204t/fingerprints.yml)

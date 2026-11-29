@@ -120,7 +120,11 @@ end
 
 local function init(_, device)
   if not device:supports_capability(capabilities.presenceSensor) then
-    device:try_update_metadata({ profile = "tuya-presence-sensor-4" })
+    local profile = "tuya-presence-sensor-4"
+    if device:get_manufacturer() == "HOBEIAN" and device:get_model() == "ZG-204ZV" then
+      profile = "tuya-presence-sensor-2"
+    end
+    device:try_update_metadata({ profile = profile })
   else
     schedule_absence(device)
     local sensitivity = preference_value(device.preferences, SENSITIVITY_PREFERENCE)
@@ -187,6 +191,9 @@ local function handle_tuya_report(_, device, zb_rx)
 end
 
 local function refresh(_, device)
+  if not device:supports_capability(capabilities.temperatureMeasurement) then
+    return
+  end
   device:send(clusters.TemperatureMeasurement.attributes.MeasuredValue:read(device))
   device:send(clusters.RelativeHumidity.attributes.MeasuredValue:read(device))
 end

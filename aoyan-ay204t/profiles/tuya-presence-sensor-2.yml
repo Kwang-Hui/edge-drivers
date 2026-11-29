@@ -1,0 +1,15 @@
+name: tuya-presence-sensor-2
+components:
+  - id: main
+    capabilities:
+      - id: presenceSensor
+        version: 1
+      - id: illuminanceMeasurement
+        version: 1
+    categories:
+      - name: PresenceSensor
+preferences:
+  - preferenceId: drumfield13835.detectionSensitivity
+    explicit: true
+  - preferenceId: drumfield13835.absenceDelay
+    explicit: true

@@ -9,3 +9,8 @@ zigbeeManufacturer:
     manufacturer: AOYAN
     model: AY204T
     deviceProfileName: tuya-presence-sensor-4
+  - id: HOBEIAN/ZG-204ZV
+    deviceLabel: HOBEIAN ZG-204ZV Presence Sensor
+    manufacturer: HOBEIAN
+    model: ZG-204ZV
+    deviceProfileName: tuya-presence-sensor-2
